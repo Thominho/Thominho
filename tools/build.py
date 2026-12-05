@@ -330,9 +330,8 @@ def footer():
 # ---------------------------------------------------------------- sections
 
 SECTIONS = {
-    "eps1.0": ("eps1.0_", "hellofriend.mov"),
-    "eps1.1": ("eps1.1_", "st4ck.yml"),
-    "eps1.2": ("eps1.2_", "c0nt4ct.eml"),
+    "eps1.0": ("eps1.0_", "st4ck.yml"),
+    "eps1.1": ("eps1.1_", "c0nt4ct.eml"),
 }
 
 
