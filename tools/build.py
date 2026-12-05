@@ -10,7 +10,6 @@ import html
 import json
 import pathlib
 import random
-import textwrap
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -332,11 +331,8 @@ def footer():
 
 SECTIONS = {
     "eps1.0": ("eps1.0_", "hellofriend.mov"),
-    "eps1.1": ("eps1.1_", "m4c0s-t00ls.app"),
-    "eps1.2": ("eps1.2_", "pr1v4cy.ps1"),
-    "eps1.3": ("eps1.3_", "s1de-qu3sts.exe"),
-    "eps1.4": ("eps1.4_", "st4ck.yml"),
-    "eps1.5": ("eps1.5_", "c0nt4ct.eml"),
+    "eps1.1": ("eps1.1_", "st4ck.yml"),
+    "eps1.2": ("eps1.2_", "c0nt4ct.eml"),
 }
 
 
@@ -351,103 +347,12 @@ def divider(pre, name):
     return doc(W, H, [], body, pre + name)
 
 
-# ---------------------------------------------------------------- cards
-
-CARDS = [
-    ("finder-address-bar", "swift", "macos",
-     "An editable address bar for Finder, like the one in Windows Explorer. "
-     "Type or paste a path, press Enter.",
-     "Editovatelný adresní řádek pro Finder, jako ve Windows Exploreru. "
-     "Napiš nebo vlož cestu a stiskni Enter."),
-    ("unannoy", "shell", "macos",
-     "Fixes 40+ macOS annoyances: Finder search, Spaces reordering, smart "
-     "quotes, .DS_Store, Liquid Glass. One command, reversible, no sudo.",
-     "Opraví 40+ otravností macOS: hledání ve Finderu, plochy, chytré "
-     "uvozovky, .DS_Store, Liquid Glass. Jeden příkaz, vratné, bez sudo."),
-    ("mostoken", "swift", "macos",
-     "Two Macs, one computer: drag windows from one Mac to the other "
-     "across the edge of the screen.",
-     "Spojí dva Macy jako jeden počítač: přetahuj okna mezi nimi přes "
-     "okraj obrazovky."),
-    ("BrumlikAI", "swift", "macos",
-     "Notes for the calls you take on your Mac: records both sides, "
-     "transcribes, summarises, adds meetings and to-dos.",
-     "Poznámky z hovorů na Macu: nahraje obě strany, přepíše, shrne "
-     "a přidá schůzky do Kalendáře a úkoly do Připomínek."),
-    ("windows-privacy-debloat", "powershell", "windows",
-     "Turns off Windows 10/11 telemetry, Recall, Copilot data collection and "
-     "ads, without weakening Defender, Firewall, UAC or updates.",
-     "Vypne telemetrii Windows 10/11, Recall, sběr dat pro Copilot a reklamy, "
-     "aniž by oslabil Defender, Firewall, UAC nebo aktualizace."),
-    ("privacy-drift", "powershell", "windows",
-     "Find out when Windows last changed your privacy settings, and whether "
-     "an update did it. Read-only, no baseline needed.",
-     "Zjistí, kdy Windows naposledy změnil nastavení soukromí a jestli to "
-     "byla aktualizace. Jen čte, nic dalšího nepotřebuje."),
-    ("even-g1-translator", "c", "g1 glasses",
-     "Live translator for Even Realities G1 smart glasses, with ready-to-say "
-     "replies and pronunciation. iPhone + Mac.",
-     "Živý překladač pro chytré brýle Even Realities G1, s odpověďmi "
-     "připravenými k vyslovení a výslovností. iPhone + Mac."),
-    ("webos-game-translator", "javascript", "lg webos",
-     "Live translated subtitles for console games on LG webOS TVs, "
-     "translated offline on a Mac. No capture card.",
-     "Živé přeložené titulky ke konzolovým hrám na televizích LG webOS, "
-     "překládá se offline na Macu. Bez capture karty."),
-    ("commandos-1080p-fix", "powershell", "windows",
-     "Native 1080p, smooth mouse and clean map borders for Commandos: Behind "
-     "Enemy Lines and Beyond the Call of Duty on Steam.",
-     "Nativní 1080p, plynulá myš a čisté okraje mapy pro Commandos: Behind "
-     "Enemy Lines a Beyond the Call of Duty ze Steamu."),
-    ("bitcoin-pq-l2-analysis", "python", "research",
-     "What a legacy signature sunset would do to pre-signed layer-2 "
-     "contracts. Draft with reproducible measurements.",
-     "Co by ukončení starých typů podpisů udělalo s předem podepsanými "
-     "layer-2 kontrakty. Koncept s reprodukovatelnými měřeními."),
-]
-
-
-def card(i, name, lang, platform, desc, desc_cs):
-    W, H = 480, 284
-    wrap = lambda t: textwrap.wrap(t, 47, break_on_hyphens=False)
-    en, cs = wrap(desc), wrap(desc_cs)
-    assert len(en) <= 3 and len(cs) <= 3, (name, en, cs)
-    p = [f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" '
-         f'fill="#0c0c0e" stroke="{EDGE}"/>']
-    p.append(mono(28, 50, 18, [("~/", RED), (name, WHITE)], weight="700"))
-    idx = f"0x{i:02x}"
-    p.append(mono(W - 28 - len(idx) * 12 * CW, 49, 12, [(idx, DIM)]))
-    y = 90
-    for ln in en:
-        p.append(mono(28, y, 14, [(ln, "#b4b9c1")]))
-        y += 22
-    y += 14
-    for ln in cs:
-        p.append(mono(28, y, 14, [(ln, "#7b8089")]))
-        y += 22
-    x, ty = 28, H - 44
-    for k, label in enumerate([lang, platform]):
-        tw = len(label) * 12 * CW + 18
-        stroke, fill, color = (RED, "#e8232a1a", RED) if k == 0 else ("#3a3a40", "none", GREY)
-        p.append(f'<rect x="{x}" y="{ty}" width="{tw:.1f}" height="24" rx="5" '
-                 f'fill="{fill}" stroke="{stroke}"/>')
-        p.append(mono(x + 9, ty + 16, 12, [(label, color)]))
-        x += tw + 10
-    p.append(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="11" '
-             f'fill="url(#scan)" opacity=".5"/>')
-    defs = ['<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">'
-            '<rect width="4" height="1" fill="#000" fill-opacity=".38"/></pattern>']
-    return doc(W, H, defs, "".join(p), f"{name}: {desc} / {desc_cs}")
-
-
 def main():
-    (ASSETS / "cards").mkdir(parents=True, exist_ok=True)
+    ASSETS.mkdir(exist_ok=True)
     (ASSETS / "header.svg").write_text(header())
     (ASSETS / "footer.svg").write_text(footer())
     for key, (pre, name) in SECTIONS.items():
         (ASSETS / f"{key}.svg").write_text(divider(pre, name))
-    for i, c in enumerate(CARDS, 1):
-        (ASSETS / "cards" / f"{c[0]}.svg").write_text(card(i, *c))
     print("ok:", sorted(str(p.relative_to(ROOT)) for p in ASSETS.rglob("*.svg")))
 
 

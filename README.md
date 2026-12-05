@@ -28,32 +28,7 @@ kvůli výsledku, ne kvůli hype.
 
 <br><br>
 
-<img src="assets/eps1.1.svg" width="100%" alt="eps1.1_m4c0s-t00ls.app">
-
-<p>
-<a href="https://github.com/Thominho/finder-address-bar"><img src="assets/cards/finder-address-bar.svg" width="49%" alt="finder-address-bar: an editable address bar for Finder, like the one in Windows Explorer."></a>
-<a href="https://github.com/Thominho/unannoy"><img src="assets/cards/unannoy.svg" width="49%" alt="unannoy: fixes 40+ macOS annoyances with one reversible command."></a>
-<a href="https://github.com/Thominho/mostoken"><img src="assets/cards/mostoken.svg" width="49%" alt="mostoken: two Macs, one computer. Drag windows between them across the screen edge."></a>
-<a href="https://github.com/Thominho/BrumlikAI"><img src="assets/cards/BrumlikAI.svg" width="49%" alt="BrumlikAI: notes for the calls you take on your Mac."></a>
-</p>
-
-<img src="assets/eps1.2.svg" width="100%" alt="eps1.2_pr1v4cy.ps1">
-
-<p>
-<a href="https://github.com/Thominho/windows-privacy-debloat"><img src="assets/cards/windows-privacy-debloat.svg" width="49%" alt="windows-privacy-debloat: turns off Windows 10/11 telemetry, Recall, Copilot data collection and ads."></a>
-<a href="https://github.com/Thominho/privacy-drift"><img src="assets/cards/privacy-drift.svg" width="49%" alt="privacy-drift: find out when Windows last changed your privacy settings."></a>
-</p>
-
-<img src="assets/eps1.3.svg" width="100%" alt="eps1.3_s1de-qu3sts.exe">
-
-<p>
-<a href="https://github.com/Thominho/even-g1-translator"><img src="assets/cards/even-g1-translator.svg" width="49%" alt="even-g1-translator: live translator for Even Realities G1 smart glasses."></a>
-<a href="https://github.com/Thominho/webos-game-translator"><img src="assets/cards/webos-game-translator.svg" width="49%" alt="webos-game-translator: live translated subtitles for console games on LG webOS TVs."></a>
-<a href="https://github.com/Thominho/commandos-1080p-fix"><img src="assets/cards/commandos-1080p-fix.svg" width="49%" alt="commandos-1080p-fix: native 1080p and smooth mouse for Commandos on Steam."></a>
-<a href="https://github.com/Thominho/bitcoin-pq-l2-analysis"><img src="assets/cards/bitcoin-pq-l2-analysis.svg" width="49%" alt="bitcoin-pq-l2-analysis: what a legacy signature sunset would do to pre-signed layer-2 contracts."></a>
-</p>
-
-<img src="assets/eps1.4.svg" width="100%" alt="eps1.4_st4ck.yml">
+<img src="assets/eps1.1.svg" width="100%" alt="eps1.1_st4ck.yml">
 
 ```yaml
 # what i use / co používám
@@ -65,7 +40,7 @@ native:   [swift, powershell, bash]
 ai:       [llm apis, rag, vector dbs, automation]
 ```
 
-<img src="assets/eps1.5.svg" width="100%" alt="eps1.5_c0nt4ct.eml">
+<img src="assets/eps1.2.svg" width="100%" alt="eps1.2_c0nt4ct.eml">
 
 <samp>
 web&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ <a href="https://tomasmotl.cz/">tomasmotl.cz</a><br>
