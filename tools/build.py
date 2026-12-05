@@ -251,11 +251,11 @@ def header():
 
     # what I do
     sub = [("full-stack developer", WHITE), ("  //  ", RED),
-           ("websites & apps that work, on servers that don't go down", GREY)]
+           ("websites, e-shops and web apps, from design to deployment", GREY)]
     line, t = typed(defs, X, 298, 16, sub, 3.9, 0.014, 3)
     p.append(line)
     sub_cs = [("full-stack vývojář", WHITE), ("  //  ", RED),
-              ("weby a aplikace, které fungují, na serverech, které nespadnou", GREY)]
+              ("weby, e-shopy a webové aplikace, od návrhu po nasazení", GREY)]
     line, t = typed(defs, X, 326, 16, sub_cs, t + 0.15, 0.014, 4)
     p.append(line)
 
@@ -271,7 +271,7 @@ def header():
     tag = "fsociety"
     p.append(f'<rect y="{sb}" width="{len(tag) * cw + 28:.1f}" height="{H - sb}" fill="{RED}"/>')
     p.append(mono(14, sb + 23, ts, [(tag, "#0a0a0b")], weight="700"))
-    wins = [("0:web*", WHITE), ("  1:servers  2:macos  3:windows", GREY)]
+    wins = [("0:web*", WHITE), ("  1:eshop  2:servers  3:macos  4:windows", GREY)]
     p.append(mono(len(tag) * cw + 44, sb + 23, ts, wins))
     right = [("tomasmotl.cz", GREY), ("  │  ", DIM), ("uptime 15+ yrs", GREY)]
     p.append(mono(W - 18 - seglen(right) * cw, sb + 23, ts, right))
@@ -280,8 +280,8 @@ def header():
             f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" '
             f'fill="none" stroke="{EDGE}"/>')
     label = ("thominho@fsociety:~$ whoami — hello, friend. — Tomáš Motl, "
-             "full-stack developer: websites & apps that work, on servers that don't go down. "
-             "Full-stack vývojář: weby a aplikace, které fungují, na serverech, které nespadnou.")
+             "full-stack developer: websites, e-shops and web apps, from design to deployment. "
+             "Full-stack vývojář: weby, e-shopy a webové aplikace, od návrhu po nasazení.")
     return doc(W, H, defs, body, label)
 
 
