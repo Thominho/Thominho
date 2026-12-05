@@ -251,11 +251,11 @@ def header():
 
     # what I do
     sub = [("full-stack developer", WHITE), ("  //  ", RED),
-           ("websites, e-shops and web apps, from design to deployment", GREY)]
+           ("websites, e-shops and web apps, custom-built or on proven open source", GREY)]
     line, t = typed(defs, X, 298, 16, sub, 3.9, 0.014, 3)
     p.append(line)
     sub_cs = [("full-stack vývojář", WHITE), ("  //  ", RED),
-              ("weby, e-shopy a webové aplikace, od návrhu po nasazení", GREY)]
+              ("weby, e-shopy a webové aplikace, na míru i na osvědčeném open source", GREY)]
     line, t = typed(defs, X, 326, 16, sub_cs, t + 0.15, 0.014, 4)
     p.append(line)
 
@@ -280,8 +280,8 @@ def header():
             f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" '
             f'fill="none" stroke="{EDGE}"/>')
     label = ("thominho@fsociety:~$ whoami — hello, friend. — Tomáš Motl, "
-             "full-stack developer: websites, e-shops and web apps, from design to deployment. "
-             "Full-stack vývojář: weby, e-shopy a webové aplikace, od návrhu po nasazení.")
+             "full-stack developer: websites, e-shops and web apps, custom-built or on proven open source. "
+             "Full-stack vývojář: weby, e-shopy a webové aplikace, na míru i na osvědčeném open source.")
     return doc(W, H, defs, body, label)
 
 

@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="thominho@fsociety:~$ whoami — hello, friend. — Tomáš Motl, full-stack developer: websites, e-shops and web apps, from design to deployment. / Full-stack vývojář: weby, e-shopy a webové aplikace, od návrhu po nasazení.">
+<img src="assets/header.svg" width="100%" alt="thominho@fsociety:~$ whoami — hello, friend. — Tomáš Motl, full-stack developer: websites, e-shops and web apps, custom-built or on proven open source. / Full-stack vývojář: weby, e-shopy a webové aplikace, na míru i na osvědčeném open source.">
 
 <img src="assets/eps1.0.svg" width="100%" alt="eps1.0_hellofriend.mov">
 
@@ -6,6 +6,7 @@
 $ cat about.en<br>
 <br>
 i build websites, e-shops and web apps, from the first design to deployment.<br>
+custom-built when it needs to be, on proven open source when that makes more sense.<br>
 fifteen years of it. php, laravel, javascript, node, sql, linux.<br>
 i set the server up, lock it down and keep it running.<br>
 <br>
@@ -17,6 +18,7 @@ for the results, not the hype.<br>
 $ cat about.cs<br>
 <br>
 dělám weby, e-shopy a webové aplikace, od prvního návrhu po nasazení.<br>
+na míru, když je to potřeba, na osvědčeném open source, když to dává větší smysl.<br>
 přes patnáct let praxe. php, laravel, javascript, node, sql, linux.<br>
 server nainstaluju, zabezpečím a postarám se, aby běžel.<br>
 <br>
