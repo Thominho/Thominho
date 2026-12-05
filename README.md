@@ -4,12 +4,17 @@
 
 ```yaml
 # what i use / co používám
-frontend: [javascript, next.js, tailwind, bootstrap, html/css]
-backend:  [php, laravel, winter cms, node.js, sql]
-ops:      [linux, nginx, ispconfig, docker, git, ci/cd]
-security: [tls, firewall, fail2ban, ssh keys, backups, monitoring]
-native:   [swift, powershell, bash]
-ai:       [llm apis, rag, vector dbs, automation]
+languages: [php, typescript, javascript, swift, python, powershell, bash, c, sql]
+backend:   [laravel, symfony, slim, node.js, express, trpc]
+frontend:  [next.js, react, vue, inertia, tailwind, vite, pwa]
+cms:       [winter cms, wordpress]
+e-shop:    [sylius, stripe, gopay]
+data:      [mysql, postgresql, sqlite, redis, prisma, drizzle]
+ops:       [linux, nginx, docker, github actions, ispconfig]
+security:  [tls, fail2ban, 2fa, webauthn, backups, monitoring]
+tests:     [phpunit, phpstan, vitest, eslint]
+native:    [macos, ios, windows, lg webos]
+ai:        [llm apis, transformers.js, rag]
 ```
 
 <img src="assets/eps1.1.svg" width="100%" alt="eps1.1_c0nt4ct.eml">
