@@ -7,7 +7,7 @@
 languages: [php, typescript, javascript, swift, python, powershell, bash, c, sql]
 backend:   [laravel, symfony, slim, node.js, express, trpc]
 frontend:  [next.js, react, vue, inertia, tailwind, vite, pwa]
-cms:       [winter cms, wordpress]
+cms:       [winter cms]
 e-shop:    [sylius, stripe, gopay]
 data:      [mysql, postgresql, sqlite, redis, prisma, drizzle]
 ops:       [linux, nginx, docker, github actions, ispconfig]
