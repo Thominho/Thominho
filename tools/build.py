@@ -285,37 +285,9 @@ def header():
     return doc(W, H, defs, body, label)
 
 
-# ---------------------------------------------------------------- footer
-
-def footer():
-    W, H = 1000, 124
-    defs = [crt_defs(W, H)]
-    p = [f'<rect width="{W}" height="{H}" fill="{BG}"/>']
-    X, s = 40, 17
-    pw = seglen(PROMPT) * s * CW
-
-    p.append(shown(mono(X, 48, s, PROMPT), 0.3))
-    line, t = typed(defs, X + pw, 48, s, [("exit", WHITE)], 1.0, 0.12, 13,
-                    cursor=(0.3, 1.8))
-    p.append(line)
-
-    line, t = typed(defs, X, 84, 18, [("goodbye, friend.", RED)], 1.9, 0.08, 14,
-                    cursor=(1.8, 3.5), cursor_color=RED)
-    p.append(line)
-    p.append(shown(mono(X + 19 * 18 * CW, 84, 14,
-                        [("[connection to fsociety closed]", DIM)]), 3.5))
-
-    body = (f'<g clip-path="url(#win)">{"".join(p)}{crt_overlay(W, H)}</g>'
-            f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" '
-            f'fill="none" stroke="{EDGE}"/>')
-    label = "$ exit — goodbye, friend."
-    return doc(W, H, defs, body, label)
-
-
 def main():
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "header.svg").write_text(header())
-    (ASSETS / "exit.svg").write_text(footer())
     print("ok:", sorted(str(p.relative_to(ROOT)) for p in ASSETS.rglob("*.svg")))
 
 
