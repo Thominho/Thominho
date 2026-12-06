@@ -327,31 +327,10 @@ def footer():
     return doc(W, H, defs, body, label)
 
 
-# ---------------------------------------------------------------- sections
-
-SECTIONS = {
-    "eps1.0": ("eps1.0_", "st4ck.yml"),
-    "eps1.1": ("eps1.1_", "c0nt4ct.eml"),
-}
-
-
-def divider(pre, name):
-    """Transparent, so it sits on GitHub's light and dark backgrounds alike."""
-    W, H, s = 1000, 60, 22
-    segs = [(pre, GREY), (name, RED)]
-    end = seglen(segs) * s * CW
-    body = (mono(0, 40, s, segs, weight="700") +
-            f'<line x1="{end + 18:.1f}" y1="32.5" x2="{W}" y2="32.5" '
-            f'stroke="{GREY}" stroke-opacity=".35"/>')
-    return doc(W, H, [], body, pre + name)
-
-
 def main():
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "header.svg").write_text(header())
     (ASSETS / "footer.svg").write_text(footer())
-    for key, (pre, name) in SECTIONS.items():
-        (ASSETS / f"{key}.svg").write_text(divider(pre, name))
     print("ok:", sorted(str(p.relative_to(ROOT)) for p in ASSETS.rglob("*.svg")))
 
 
