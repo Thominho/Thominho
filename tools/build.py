@@ -288,42 +288,27 @@ def header():
 # ---------------------------------------------------------------- footer
 
 def footer():
-    W, H = 1000, 226
+    W, H = 1000, 124
     defs = [crt_defs(W, H)]
     p = [f'<rect width="{W}" height="{H}" fill="{BG}"/>']
     X, s = 40, 17
     pw = seglen(PROMPT) * s * CW
 
     p.append(shown(mono(X, 48, s, PROMPT), 0.3))
-    line, t = typed(defs, X + pw, 48, s, [("cat .plan", WHITE)], 1.0, 0.1, 11,
-                    cursor=(0.3, 2.1))
+    line, t = typed(defs, X + pw, 48, s, [("exit", WHITE)], 1.0, 0.12, 13,
+                    cursor=(0.3, 1.8))
     p.append(line)
 
-    quote = [("when you see a good move, look for a better one.", WHITE)]
-    line, t = typed(defs, X, 84, 18, quote, 2.2, 0.045, 12, cursor=(2.1, 5.0))
+    line, t = typed(defs, X, 84, 18, [("goodbye, friend.", RED)], 1.9, 0.08, 14,
+                    cursor=(1.8, 3.5), cursor_color=RED)
     p.append(line)
-    p.append(shown(mono(X + (len(quote[0][0]) + 3) * 18 * CW, 84, 18,
-                        [("# emanuel lasker", DIM)]), 4.8))
-    quote_cs = [("když vidíš dobrý tah, hledej lepší.", GREY)]
-    line, t = typed(defs, X, 114, 18, quote_cs, 5.0, 0.04, 15)
-    p.append(line)
-
-    p.append(shown(mono(X, 150, s, PROMPT), 6.6))
-    line, t = typed(defs, X + pw, 150, s, [("exit", WHITE)], 7.3, 0.12, 13,
-                    cursor=(6.6, 8.1))
-    p.append(line)
-
-    line, t = typed(defs, X, 186, 18, [("goodbye, friend.", RED)], 8.2, 0.08, 14,
-                    cursor=(8.1, 9.8), cursor_color=RED)
-    p.append(line)
-    p.append(shown(mono(X + 19 * 18 * CW, 186, 14,
-                        [("[connection to fsociety closed]", DIM)]), 9.8))
+    p.append(shown(mono(X + 19 * 18 * CW, 84, 14,
+                        [("[connection to fsociety closed]", DIM)]), 3.5))
 
     body = (f'<g clip-path="url(#win)">{"".join(p)}{crt_overlay(W, H)}</g>'
             f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" '
             f'fill="none" stroke="{EDGE}"/>')
-    label = ("$ cat .plan — when you see a good move, look for a better one. "
-             "(Emanuel Lasker) / Když vidíš dobrý tah, hledej lepší. — goodbye, friend.")
+    label = "$ exit — goodbye, friend."
     return doc(W, H, defs, body, label)
 
 
