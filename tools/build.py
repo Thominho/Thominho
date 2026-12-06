@@ -315,7 +315,7 @@ def footer():
 def main():
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "header.svg").write_text(header())
-    (ASSETS / "footer.svg").write_text(footer())
+    (ASSETS / "exit.svg").write_text(footer())
     print("ok:", sorted(str(p.relative_to(ROOT)) for p in ASSETS.rglob("*.svg")))
 
 
